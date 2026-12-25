@@ -1,0 +1,12 @@
+# Chu kỳ xử lý cây (tick). 20 tick = 1 giây
+tick-interval: 20
+
+# Tự gửi resource pack khi người chơi vào server
+resource-pack:
+  enabled: false
+  # Link TẢI TRỰC TIẾP tới file zip
+  url: ""
+  # SHA-1 (40 ký tự) do lệnh /ccrop buildpack in ra
+  sha1: ""
+  required: false
+  prompt: "<yellow>Hãy cài resource pack để nhìn thấy cây trồng."

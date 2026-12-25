@@ -1,0 +1,35 @@
+crops:
+  ca_chua:
+    seed-item:
+      material: WHEAT_SEEDS
+      name: "<green>Hạt giống cà chua"
+      lore:
+        - "<gray>Chuột phải lên đất canh tác ẩm để trồng"
+      item-model: "customcrops:tomato_seed"
+      custom-model-data: 1001
+    harvest-item:
+      material: APPLE
+      name: "<red>Cà chua"
+      lore:
+        - "<gray>Cà chua chín mọng"
+      item-model: "customcrops:tomato"
+      custom-model-data: 1002
+    # Thứ tự từ non (0) đến trưởng thành (cuối danh sách)
+    stages:
+      - { item-model: "customcrops:tomato_stage_0", height: 0.3 }
+      - { item-model: "customcrops:tomato_stage_1", height: 0.5 }
+      - { item-model: "customcrops:tomato_stage_2", height: 0.7 }
+      - { item-model: "customcrops:tomato_stage_3", height: 0.9 }
+    growth-time: 60      # số giây giữa hai lần thử lớn
+    growth-chance: 0.6   # 0.0 đến 1.0
+    soil-requirements:
+      blocks: [FARMLAND]
+      require-water: true
+      min-light: 9
+    drops:
+      # item: seed | harvest | tên Material
+      - { item: harvest, chance: 100, min: 1, max: 3 }
+      - { item: seed, chance: 100, min: 1, max: 1 }
+      - { item: seed, chance: 30, min: 1, max: 2 }
+    # Chuột phải thu hoạch và quay về giai đoạn này; -1 để tắt
+    replant-stage: 1

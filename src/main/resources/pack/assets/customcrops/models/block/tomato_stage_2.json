@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "customcrops:block/tomato_stage_2",
+    "particle": "customcrops:block/tomato_stage_2"
+  }
+}

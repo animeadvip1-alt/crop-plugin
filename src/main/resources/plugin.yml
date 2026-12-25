@@ -1,0 +1,12 @@
+name: CustomCrops
+version: 1.0.0
+main: vn.example.customcrops.CustomCropsPlugin
+api-version: '1.21.4'
+commands:
+  ccrop:
+    description: Quản lý cây trồng tuỳ chỉnh
+    usage: /ccrop <give|reload|buildpack>
+    permission: customcrops.admin
+permissions:
+  customcrops.admin:
+    default: op
